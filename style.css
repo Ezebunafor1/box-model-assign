@@ -1,0 +1,26 @@
+body{ padding: 500px auto 500px;
+    background-color: rgb(222, 200, 179);
+}
+main{ margin-left: 250px;
+    margin-right: 250px;
+    background-color: whitesmoke;
+    border-radius: 20px;
+}
+img{ border-radius: 20px;
+    margin-top: 40PX;
+}
+section{
+
+    margin: 40PX;
+}
+.A{
+    background-color: rgb(241, 238, 243);
+    border-radius: 10px;
+}
+h2{
+    color: rgb(247, 105, 105);
+}
+#text{
+    word-spacing: 500px;
+}
+.c{color: rgb(252, 109, 109);}
